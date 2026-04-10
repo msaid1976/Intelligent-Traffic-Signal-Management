@@ -86,9 +86,7 @@ This demonstrates balanced decision-making under complex conditions.
 
 ## ⚙️ Project Structure
 ```
-├── Assignment.ipynb          # Main implementation
-├── Group 2 Assignment.py    # Python implementation
-├── report.docx              # Research document
+├── Intelligent_Traffic_Signal_Management.ipynb          # Main implementation
 └── README.md
 ```
 
@@ -102,11 +100,6 @@ pip install numpy matplotlib
 ```
 
 ### 2. Run Python Script
-```
-python "Group 2 Assignment.py"
-```
-
-### 3. Or Run Notebook
 ```
 jupyter notebook Assignment.ipynb
 ```
